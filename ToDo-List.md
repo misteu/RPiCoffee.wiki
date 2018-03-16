@@ -1,4 +1,4 @@
-[o] Checkout the positions of relevant sensors (water, coffe grounds level) for feedback
+[-] # '[-]' Checkout the positions of relevant sensors (water, coffe grounds level) for feedback
 
 [ ] Implement mongoDB for statistics, settings, etc.
 
