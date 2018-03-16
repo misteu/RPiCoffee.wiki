@@ -27,6 +27,7 @@ SDH 3,2 SW
 0,26 €
 
 Kupferlackdraht 0,1, 0,2 und 0,3 mm Durchmesser je 10m lang (ebay)
+
 (enamelled copper wire, three different diameters, length: 10m each)
 2,00 €
 
@@ -39,7 +40,8 @@ Kupferlackdraht 0,1, 0,2 und 0,3 mm Durchmesser je 10m lang (ebay)
 40STK. 20CM JUMPER KABEL FÜR MALE TO FEMALE BREADBOARD (ebay)
 1,00 €
 
-Sicherheit Bit Set Manipulationssichere Schraubendreher Bohrer Hex Torx 
+Sicherheit Bit Set Manipulationssichere Schraubendreher Bohrer Hex Torx
+
 (Torx security screw bits, 12pcs) (ebay)
 2,99 €
 
@@ -47,18 +49,22 @@ Sicherheit Bit Set Manipulationssichere Schraubendreher Bohrer Hex Torx
 ### SMD parts for printed interface PCB
 
 Optocoupler driver transistor
+
 50x BC847 BC847C SMD Transistor SOT23 45V 0,1A 100mA 300mW NPN Diodes Inc
 2,19 €
 
 Pulldown-resistors
+
 100 x 33kOhm | Widerstand | Resistor | 0,125W | SMD | 0805 | ±1% |
 1,27 €
 
 Base-resistors
+
 100 x 5.6kOhm | Widerstand | Resistor | 0,125W | SMD | 0805 | ±1% |
 1,27 €
 
 Resistor for optocoupler LED
+
 100 x 220Ohm | Widerstand | Resistor | 0,125W | SMD | 0805 | ±1% |
 1,27 €
 
