@@ -2,7 +2,7 @@
 * [[ToDo List|ToDo List]]
 * [[WebApp to GPIO|WebApp to GPIO]]
   * [[User Interface|User Interface]]
-  * [[Python/Flask|Python/Flask]]
+  * [[Dictionary of buttons|Dictionary of buttons]]
 * [[Electronics|Electronics]]
   * [[Shopping list|Shopping list]]
   * [[Schematics|Schematics]]
