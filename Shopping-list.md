@@ -38,9 +38,7 @@ Kupferlackdraht 0,1, 0,2 und 0,3 mm Durchmesser je 10m lang (enamelled copper wi
 40STK. 20CM JUMPER KABEL FÜR MALE TO FEMALE BREADBOARD (ebay)
 1,00 €
 
-Sicherheit Bit Set Manipulationssichere Schraubendreher Bohrer Hex Torx
-
-(Torx security screw bits, 12pcs) (ebay)
+Sicherheit Bit Set Manipulationssichere Schraubendreher Bohrer Hex Torx (Torx security screw bits, 12pcs) (ebay)
 2,99 €
 
 
