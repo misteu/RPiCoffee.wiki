@@ -4,4 +4,4 @@ As part of this project my coffee-machine _DeLonghi ECAM 22.110.B Magnifica S_ w
 
 This wiki's purpose is to describe the project in more depth. For a general overview, visit [RPiCoffee GitHub Pages](https://misteu.github.io/RPiCoffee/)
 
-I am looking forward to hearing of any ideas concerning this project! Just open an issue or drop a message 😃
+I am looking forward to hearing of any ideas concerning this project! Just open an issue or drop a message 🤓
