@@ -44,22 +44,22 @@ Sicherheit Bit Set Manipulationssichere Schraubendreher Bohrer Hex Torx (Torx se
 
 ### SMD parts for printed interface PCB
 
-Optocoupler driver transistor
+_Optocoupler driver transistor_
 
 50x BC847 BC847C SMD Transistor SOT23 45V 0,1A 100mA 300mW NPN Diodes Inc
 2,19 €
 
-Pulldown-resistors
+_Pulldown-resistors_
 
 100 x 33kOhm | Widerstand | Resistor | 0,125W | SMD | 0805 | ±1% |
 1,27 €
 
-Base-resistors
+_Base-resistors_
 
 100 x 5.6kOhm | Widerstand | Resistor | 0,125W | SMD | 0805 | ±1% |
 1,27 €
 
-Resistor for optocoupler LED
+_Resistor for optocoupler LED_
 
 100 x 220Ohm | Widerstand | Resistor | 0,125W | SMD | 0805 | ±1% |
 1,27 €
