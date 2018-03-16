@@ -1,4 +1,4 @@
-My first idea was to define some kind of coffee-machine JSON semantics, like shown on this projects GitHub-pages:
+My first idea was to define some kind of coffee-machine JSON semantics, like this:
 
 ```json
 {
