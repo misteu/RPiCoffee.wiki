@@ -16,6 +16,22 @@ LTV 817
 OPTOKOPPLER
 2,86 €
 
+1x
+SDH 1,6 SW
+10er Pack 2:1 Schrumpfschlauch, 1,6mm schwarz
+0,25 €
+
+1x
+SDH 2,4 RT
+10er Pack 2:1 Schrumpfschlauch, 2,4mm rot
+0,32 €
+
+1x
+SDH 3,2 SW
+10er Pack 2:1 Schrumpfschlauch, 3,2mm schwarz
+0,26 €
+
+### For prototyping purposes ###
 20x
 BC 547A CDIL
 Transistor NPN TO-92 45V 0,1A 0,5W
@@ -41,6 +57,8 @@ Widerstand, Kohleschicht, 200 Ohm, 0207, 250 mW, 5%
 Widerstand, Kohleschicht, 5,6 kOhm, 0207, 250 mW, 5%
 0,67 €
 
+### For integrating the USB-power-supply into the machines 230V rails (not used for security reasons) ###
+
 5x 
 WAGO 221-413
 Verbindungsklemme, 3-Leiteranschluss
@@ -55,18 +73,3 @@ Schaltlitze H05V-K, 0,75 mm, 10 m, braun
 H05VK 0,75-10BL
 Schaltlitze H05V-K, 0,75 mm, 10 m, blau
 1,75 €
-
-1x
-SDH 1,6 SW
-10er Pack 2:1 Schrumpfschlauch, 1,6mm schwarz
-0,25 €
-
-1x
-SDH 2,4 RT
-10er Pack 2:1 Schrumpfschlauch, 2,4mm rot
-0,32 €
-
-1x
-SDH 3,2 SW
-10er Pack 2:1 Schrumpfschlauch, 3,2mm schwarz
-0,26 €
