@@ -21,4 +21,4 @@ xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
 xhttp.send("action="+action);
 ```
 
-_espresso_ is the hostname I set for the RPi. But right now I included a fixed IP. This hostname style does not work if the HTTP-client has a custom DNS and does not use the wifi-router.
+_espresso_ is the hostname I set for the RPi. But right now I included a fixed IP. This hostname style does not work if the HTTP-client does not use the wifi-router as DNS.
