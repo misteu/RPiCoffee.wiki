@@ -17,7 +17,7 @@ I created two dictionaries with (I hope) self explaining keys, one for the actio
 
 Maybe an object oriented approach would have looked nicer but in this case (static buttons) there are no real advantages of defining a button class.
 
-The value of each item is the related to a GPIO Pin. The RPi Zero's GPIO Pins are accessible via the LED()-function of the Python-module gpiozero. Each pin can be enabled and disabled via the LED(x).on() and LED(x).off().
+The value of each item is related to a GPIO Pin. The RPi Zero's GPIO Pins are accessible via the LED()-function of the Python-module gpiozero. Each pin can be enabled and disabled via the LED(x).on() and LED(x).off().
 
 My dictionaries look like this:
 
