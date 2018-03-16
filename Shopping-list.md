@@ -1,7 +1,7 @@
 ### Raspberry and power supply
-1x Raspberry Pi Zero W 13,50€ (inkl. Versand, von pimoroni)
+1x Raspberry Pi Zero W 13,50€ (from pimoroni, incl. shipping to Germany)
 1x NT MUSB 2 WS
-USB-Ladegerät, 5 V, 2000 mA, Micro-USB
+USB-power supply, 5 V, 2000 mA, Micro-USB
 6,00 €
 
 ### other stuff from reichelt (for the interface circuit)
