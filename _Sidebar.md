@@ -1,6 +1,6 @@
 * [[Home|Home]]
 * [[ToDo List|ToDo List]]
-* [[WebApp User Interface to GPIO Pins|WebApp User Interface to GPIO Pins]]
+* [[WebApp User to GPIO|WebApp User to GPIO]]
   * [[Python/Flask|Python/Flask]]
   * [[User Interface|User Interface]]
 * [[Electronics|Electronics]]
