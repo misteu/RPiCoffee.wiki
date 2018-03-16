@@ -26,9 +26,7 @@ SDH 3,2 SW
 10er Pack 2:1 Schrumpfschlauch, 3,2mm schwarz
 0,26 €
 
-Kupferlackdraht 0,1, 0,2 und 0,3 mm Durchmesser je 10m lang (ebay)
-
-(enamelled copper wire, three different diameters, length: 10m each)
+Kupferlackdraht 0,1, 0,2 und 0,3 mm Durchmesser je 10m lang (enamelled copper wire, three different diameters, length: 10m each) (ebay)
 2,00 €
 
 40 Pin Dupont / Jumper Kabel female - female 20/30cm (ebay)
