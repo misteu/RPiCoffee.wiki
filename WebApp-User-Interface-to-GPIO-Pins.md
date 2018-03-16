@@ -1,4 +1,4 @@
-# HTML-Buttons with the help of Skeleton framework
+###  HTML-Buttons with the help of Skeleton framework
 
 The HTML-page (or Jinja-Template) of the WebApp uses the button class of the Skeleton-Template. This class gives simple <div>-elements button behaviour (like hover effects). I created two more CSS-classes for buttons. One is for aligning the vector-graphics inside the <div> element (.buttonIconAligner) and the second class defines the height of the button (x2Button in this case gives it a fixed height of 100px). The width and stacking of buttons is defined by Skeleton's grid, resulting in responsive behaviour.
 
@@ -11,7 +11,7 @@ The HTML-page (or Jinja-Template) of the WebApp uses the button class of the Ske
 </div>
 ```
 
-# Data strucuture of button requests
+###  Data strucuture of button requests
 
 My first idea was to define some kind of coffee-machine JSON semantics (see GitHub-Pages Intro). For fast deployment I use another approach right now. Maybe I introduce the JSON semantics as part of a RESTful API.
 
