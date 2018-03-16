@@ -1,12 +1,16 @@
 ### Overview ###
 
 ```
-|  Flask  |
-  ^     |
-  |  returns HTML page
- GET    |
-  |     v
-|  Client  | 
+                      RPI         
+ |                   Flask                |  ===> | GPIO output via gpiozero Python-module |
+---------------------------------------------------------------------------------------------
+  ^     |             ^              |
+  |  returns HTML     |          HTTP 200
+ GET    |            POST            |
+  |     |        (via HTML-button)   |
+  |     v             |              v
+---------------------------------------------------------------------------------------------
+              |  Client  | 
 
 ```
 
