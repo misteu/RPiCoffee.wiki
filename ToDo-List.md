@@ -24,6 +24,6 @@
  
 * [x] First espresso via webbrowser
 
-* [x] Find a way to read out LEDs at the frontpanel
+* [x] / [ ] Find a way to read out LEDs at the frontpanel
 
 * [X] Redesign User-interface
