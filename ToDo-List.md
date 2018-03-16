@@ -1,12 +1,12 @@
-[-] # '[-]' Checkout the positions of relevant sensors (water, coffe grounds level) for feedback
+* [ ] Checkout the positions of relevant sensors (water, coffe grounds level) for feedback
 
-[ ] Implement mongoDB for statistics, settings, etc.
+* [ ] Implement mongoDB for statistics, settings, etc.
 
 [ ] Changing the HTTP-Requests to a RESTful way of interaction --> would be nice for further developments like retrieving statistics!
 
 [ ] Document the API via Swagger / OpenAPI
 
-[x] Mining crypto currencies with the RPi and display the miner's status inside the WebApp
+* [x] Mining crypto currencies with the RPi and display the miner's status inside the WebApp
 
 [x] Soldering jumper wires to all of the frontpanel buttons
 
