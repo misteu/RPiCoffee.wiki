@@ -5,8 +5,8 @@
  |                   Flask                |  ===> | GPIO output via gpiozero Python-module |
 ---------------------------------------------------------------------------------------------
   ^     |             ^              |
-  |  returns HTML     |          HTTP 200
- GET    |            POST            |
+  |  returns HTML     |           HTTP 200
+ GET  (WebApp)       POST            |
   |     |        (via HTML-button)   |
   |     v             |              v
 ---------------------------------------------------------------------------------------------
