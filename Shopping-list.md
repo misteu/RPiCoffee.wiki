@@ -4,12 +4,7 @@
 USB-power supply, 5 V, 2000 mA, Micro-USB
 6,00 €
 
-### other stuff from reichelt (for the interface circuit)
-
-3x
-MOS 4051
-CD4051BE
-0,90 €
+### Interface circuit non-SMD and mechanical parts (everything from reichelt or ebay)
 
 15x
 LTV 817
@@ -30,6 +25,48 @@ SDH 2,4 RT
 SDH 3,2 SW
 10er Pack 2:1 Schrumpfschlauch, 3,2mm schwarz
 0,26 €
+
+Kupferlackdraht 0,1, 0,2 und 0,3 mm Durchmesser je 10m lang (ebay)
+(enamelled copper wire, three different diameters, length: 10m each)
+2,00 €
+
+40 Pin Dupont / Jumper Kabel female - female 20/30cm (ebay)
+2,00 €
+
+40 Pin Dupont / Jumper Kabel Stecker-Stecker 10/20cm Verbindungskabel Arduino male-male (ebay)
+1,30 €
+
+40STK. 20CM JUMPER KABEL FÜR MALE TO FEMALE BREADBOARD (ebay)
+1,00 €
+
+Sicherheit Bit Set Manipulationssichere Schraubendreher Bohrer Hex Torx 
+(Torx security screw bits, 12pcs) (ebay)
+2,99 €
+
+
+### SMD parts for printed interface PCB
+
+Optocoupler driver transistor
+50x BC847 BC847C SMD Transistor SOT23 45V 0,1A 100mA 300mW NPN Diodes Inc
+2,19 €
+
+Pulldown-resistors
+100 x 33kOhm | Widerstand | Resistor | 0,125W | SMD | 0805 | ±1% |
+1,27 €
+
+Base-resistors
+100 x 5.6kOhm | Widerstand | Resistor | 0,125W | SMD | 0805 | ±1% |
+1,27 €
+
+Resistor for optocoupler LED
+100 x 220Ohm | Widerstand | Resistor | 0,125W | SMD | 0805 | ±1% |
+1,27 €
+
+### De-Multiplexer, planned to use for the sensor reading interface ###
+3x
+MOS 4051
+CD4051BE
+0,90 €
 
 ### For prototyping purposes ###
 20x
