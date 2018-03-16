@@ -1,1 +1,1 @@
-[[homeLink|home]]
+#[[homeLink|HOME]]
