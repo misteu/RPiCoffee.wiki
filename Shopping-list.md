@@ -57,7 +57,7 @@ Widerstand, Kohleschicht, 200 Ohm, 0207, 250 mW, 5%
 Widerstand, Kohleschicht, 5,6 kOhm, 0207, 250 mW, 5%
 0,67 €
 
-### For integrating the USB-power-supply into the machines 230V rails (currently not implemented) ###
+### For connecting the USB-power-supply directly to the machines 230V rails (currently not implemented) ###
 
 5x 
 WAGO 221-413
