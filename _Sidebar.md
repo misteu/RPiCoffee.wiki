@@ -1,1 +1,5 @@
-#[[homeLink|HOME]]
+[[homeLink|Intro]]
+[[toDo|ToDo List]]
+[[software|Software]]
+[[electronics|Electronics]]
+[[schematics|Schematics]]
