@@ -1,3 +1,15 @@
+### Overview ###
+
+```
+|  Flask  |
+  ^     |
+  |  returns HTML page
+ GET    |
+  |     v
+|  Client  | 
+
+```
+
 ###  HTML-Buttons with the help of Skeleton framework
 
 The HTML-page (or Jinja-Template) of the WebApp uses the button class of the Skeleton-Template. This class gives simple div-elements button behaviour (like hover effects).
