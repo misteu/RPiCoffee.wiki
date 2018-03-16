@@ -2,4 +2,6 @@
 * [[ToDo List|toDo]]
 * [[Software|software]]
 * [[Electronics|electronics]]
+* * [[shoppingList|Shopping list]]
 * [[Schematics|schematics]]
+* [[Links|Links]]
