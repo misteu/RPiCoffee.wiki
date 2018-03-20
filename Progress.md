@@ -8,7 +8,7 @@ Another approach (that might be easier and probably does not need any filtering)
 
 Everything is fitting quite nice into the spacious area next to the original electronics. I reused the original cable managment to run the power cord for the USB power-supply powering the Raspberry Pi.
 
-![picture of cable management: interface PCB and RPi](https://github.com/misteu/RPiCoffee/blob/master/docs/images/interface+RPi_cable_management.jpg)
+![picture of cable management: interface PCB and RPi](https://github.com/misteu/RPiCoffee/blob/master/docs/images/interface+RPi_cable_management.jpg?raw=true)
 ![picture of power cord running out of the machine](images/RPi_powercord.jpg)
 
 
