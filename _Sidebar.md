@@ -8,6 +8,7 @@
   * [[Statistics with mongoDB|Statistics with mongoDB]]
   * [[Mining XMG on the Raspberry|Mining XMG on the Raspberry]]
 * [[Electronics|Electronics]]
+  * [[Progress|Progress]]
   * [[Shopping list|Shopping list]]
   * [[Schematics|Schematics]]
 * [[Links|Links]]
