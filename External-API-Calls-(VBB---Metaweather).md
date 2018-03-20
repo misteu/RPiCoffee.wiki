@@ -1,4 +1,4 @@
-I stopped the crypto-mining and implemented two other APIs instead. It is still possible to check the miners status via the URL /?infos=show&mining=show but I reused its button for checking train departure times.
+I stopped the crypto-mining on the Raspberry Pi and implemented two other APIs instead. It is still possible to check the miners status via the URL /?infos=show&mining=show but I reused its button for checking train departure times.
 
 I use the hafas-API, which is free but you need to write an email to vbb to get a demo-key. If you want to use it after trying it out, you have to sign some kind of agreement. But still it is free to use ;-)
 
