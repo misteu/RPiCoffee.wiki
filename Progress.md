@@ -8,28 +8,28 @@ Another approach (that might be easier and probably does not need any filtering)
 
 Everything is fitting quite nice into the spacious area next to the original electronics. I reused the original cable managment to run the power cord for the USB power-supply powering the Raspberry Pi.
 
-![picture of cable management: interface PCB and RPi](https://github.com/misteu/RPiCoffee/blob/master/docs/images/interface+RPi_cable_management.jpg?raw=true)
-![picture of power cord running out of the machine](images/RPi_powercord.jpg)
+![picture of cable management: interface PCB and RPi](https://github.com/misteu/RPiCoffee/blob/master/docs/images/interface+RPi_cable_management.jpg?raw=true?raw=true)
+![picture of power cord running out of the machine](https://github.com/misteu/RPiCoffee/blob/master/docs/images/RPi_powercord.jpg?raw=true?raw=true)
 
 
 My interface circuit is connected via these colorful 2,54mm grid jumper wires to the Raspberry Pi. I ordered a lot of them on ebay/china some time ago. They are available with male and female connectors in different lengths, pricing around 1-2€ for a package of 40. I also used them to connect the coffee-machine's buttons to the interface circuit. Therefore I cutted them and soldered enamelled copper wire to them (see below).
-![picture of connected interface PCB, RPi and power cord](images/interface+RPi_full.jpg)
-![picture of connected interface PCB](images/interface_connected.jpg)
+![picture of connected interface PCB, RPi and power cord](https://github.com/misteu/RPiCoffee/blob/master/docs/images/interface+RPi_full.jpg?raw=true?raw=true)
+![picture of connected interface PCB](https://github.com/misteu/RPiCoffee/blob/master/docs/images/interface_connected.jpg?raw=true)
 
 All the parts soldered to the PCB. Unfortunately, I did not route one of the ground lines. That is why there is a small pice of enamelled copper wire running at the lower edge of the PCB.
 I did not solder any smd stuff before this project. But it worked pretty good with the help of flux! I applied a mixture of colophonium and ethanol to the PCB and used my standard soldering tip with 1mm solder and somethin around 330°C.
 I put some sockets to the PCB for the optocouplers because I did not want to heat-stress the stuff inside of them too much.
 
-![picture of soldered interface PCB](images/PCB_soldered.jpg)
+![picture of soldered interface PCB](https://github.com/misteu/RPiCoffee/blob/master/docs/images/PCB_soldered.jpg?raw=true)
 
 Front and back view of the PCBs. I really like the printing quality!
-![picture of PCB's front](images/PCB_front.jpg)
-![picture of PCB's back](images/PCB_back.jpg)
+![picture of PCB's front](https://github.com/misteu/RPiCoffee/blob/master/docs/images/PCB_front.jpg?raw=true)
+![picture of PCB's back](https://github.com/misteu/RPiCoffee/blob/master/docs/images/PCB_back.jpg?raw=true)
 
 The components labels placing is not really helpful and sometimes not readable but my focus was to save as much space as possible. Anyway, not a big deal. I will solder it with my PCB software openend ;-)
 
 The PCBs are delivered!
-![picture of PCBs printed by oshpark](images/PCB_delivery.jpg)
+![picture of PCBs printed by oshpark](https://github.com/misteu/RPiCoffee/blob/master/docs/images/PCB_delivery.jpg?raw=true)
 
 Ordered: 18th February
 
@@ -48,48 +48,48 @@ I don't know if I am able to solder SMD parts with my big solder tip, maybe I wi
 
 Also I got some meters of enamelled copper wire to replace the quite thick wires I soldered to the interface before.
 
-![different enamelled copper wire](images/copperWire.JPG)
+![different enamelled copper wire](https://github.com/misteu/RPiCoffee/blob/master/docs/images/copperWire.JPG?raw=true?raw=true)
 
 I used the 0.3mm one. Now there is nothing interfering with the buttons anymore and the diameter is smaller than the SMD parts on the circuit. Everything fine!
 
 The soldering looks a little bit messy because I like to use a lot of flux.
-![final frontpanel of Delonghi Ecam](images/copperWireSoldered.JPG)
+![final frontpanel of Delonghi Ecam](https://github.com/misteu/RPiCoffee/blob/master/docs/images/copperWireSoldered.JPG?raw=true?raw=true)
 
 Now it looks much cleaner than before. I taped the wires to the original flat cable to enhance the sturdiness of the cable harness.
-![soldered enamelled copper wire](images/frontpanel_copperWire.JPG)
+![soldered enamelled copper wire](https://github.com/misteu/RPiCoffee/blob/master/docs/images/frontpanel_copperWire.JPG?raw=true?raw=true)
 
 That is the actual side-view right now. I won some space because of the better cable management, but in general it looks like before.
 
-![new cable management with soldered enamelled copper wires](images/cableManagement.JPG)
+![new cable management with soldered enamelled copper wires](https://github.com/misteu/RPiCoffee/blob/master/docs/images/cableManagement.JPG?raw=true)
 
 First espresso via webbrowser! Sorry for the jumpy filming, was a little bit excited :-D
 
-![Flask to GPIO](images/Flask_to_espresso_2.gif)
+![Flask to GPIO](https://github.com/misteu/RPiCoffee/blob/master/docs/images/Flask_to_espresso_2.gif?raw=true?raw=true)
 
 Setting GPIO Pins via webbrowser with Flask. The Raspberry Pi and the laptop are connected to my local wlan:
 
-![Flask to GPIO](images/Flask_to_GPIO.gif)
+![Flask to GPIO](https://github.com/misteu/RPiCoffee/blob/master/docs/images/Flask_to_GPIO.gif?raw=true)
 
 Yesterday I got my order of optocouplers, transistors and other stuff. I made a litte circuit to drive two channels / switches via GPIO Pins. So it can control two buttons. For my tests I connected them to the power button and the espresso button. The final layout will be produced by some PCB manufacturer.
-![Optocoupler interface circuit](images/Optocoupler_circuit.jpg)
+![Optocoupler interface circuit](https://github.com/misteu/RPiCoffee/blob/master/docs/images/Optocoupler_circuit.jpg?raw=true)
 
 
 First test of the hacked frontpanel via "hotwiring" the buttons:
 
-![Hotwiring the espresso button](images/hotwire1.gif)![Espresso out](images/hotwire2.gif)
+![Hotwiring the espresso button](https://github.com/misteu/RPiCoffee/blob/master/docs/images/hotwire1.gif?raw=true)![Espresso out](https://github.com/misteu/RPiCoffee/blob/master/docs/images/hotwire2.gif?raw=true)
 
 Here is the place where the Raspberry Pi and the interface circuit is planned to stay at. This looks like a safe place for electronics (you have to be aware of humidity) because the mainboard of the machine is placed there, too.
-![Image of the cables coming from the fron panel and the area for hacked stuff](images/cables_sideview_place_for_hacked_stuff.jpg)
+![Image of the cables coming from the fron panel and the area for hacked stuff](https://github.com/misteu/RPiCoffee/blob/master/docs/images/cables_sideview_place_for_hacked_stuff.jpg?raw=true)
 
 There is a hole for the original flat wire which is big enough for my hacked wires.
-![Image of the cable duct](images/kind_of_cable_duct.JPG)
+![Image of the cable duct](https://github.com/misteu/RPiCoffee/blob/master/docs/images/kind_of_cable_duct.JPG?raw=true)
 
 I will have to rework the running of the wires a little bit because right now the button press feels softer than before. Meaning, the wires are pressed down by the plastic grid, eventually causing damage to the isolation in the future.
 
-![Image of modified frontpanel](images/frontpanel_modified.JPG)
-![Image of modified frontpanel](images/frontpanel_modified_cablerunV1.JPG)
+![Image of modified frontpanel](https://github.com/misteu/RPiCoffee/blob/master/docs/images/frontpanel_modified.JPG?raw=true)
+![Image of modified frontpanel](https://github.com/misteu/RPiCoffee/blob/master/docs/images/frontpanel_modified_cablerunV1.JPG?raw=true)
 
-![Image of the openened frontpanel](images/frontpanel_unmodified_opened.JPG)
+![Image of the openened frontpanel](https://github.com/misteu/RPiCoffee/blob/master/docs/images/frontpanel_unmodified_opened.JPG?raw=true)
 
 First step is finished with soldering jumper cables to every switch. I planned to do the same with the LEDs for reading out the machine's status and errors but the SMD-LEDs are pretty small and my solder tip seemed to big for proper soldering. You can see them some of them (DL3 - DL5) in the first row of the circuit board.
 
