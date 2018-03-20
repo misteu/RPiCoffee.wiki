@@ -1,4 +1,5 @@
-+++ UPDATE: Mining still possible but stopped right now +++
++++ UPDATE: Mining still possible but stopped right now  (due to fear of burning the RPi in longterm... and its general uselesness of course 😄)+++
+
 The mining "menu" is implemented. I installed a miner on the RPi to mine "MagiCoins" (XMG) for the suprnova-Pool. I installed everything like shown here: [http://techgeeks.de/bitcoin-mining-mit-dem-raspberry-pi-3/](http://techgeeks.de/bitcoin-mining-mit-dem-raspberry-pi-3/)
 
 I wrote a little bash-script to start the miner with all the needed login credentials to connect to the mining pool. The bash script is started via the nohup command to prevent it from shutting down when the ssh-connection to the RPi is closed.
