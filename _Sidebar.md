@@ -6,6 +6,7 @@
 * [[Software features]]
   * [[External API-Calls (VBB + Metaweather)|External API-Calls (VBB + Metaweather)]]
   * [[Statistics with mongoDB|Statistics with mongoDB]]
+  * [[Mining XMG on the Raspberry|Mining XMG on the Raspberry]]
 * [[Electronics|Electronics]]
   * [[Shopping list|Shopping list]]
   * [[Schematics|Schematics]]
