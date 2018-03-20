@@ -15,4 +15,4 @@ In my case do use a much slower RPi Zero with just one CPU core. Maybe one reaso
 
 Therefore it is reasonable to stop it in near future :-) Maybe one XMG is a nice goal.
 
-![picture of mining information](images/mining_infos.png)
+![picture of mining information](https://github.com/misteu/RPiCoffee/images/mining_infos.png)
