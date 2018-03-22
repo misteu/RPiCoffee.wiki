@@ -7,3 +7,5 @@ Right now the machine can be fully controlled via a WebApp hosted by a Raspberry
 This wiki's purpose is to describe the project in more depth. For a general overview, visit [RPiCoffee GitHub Pages](https://misteu.github.io/RPiCoffee/)
 
 I am looking forward to hearing of any ideas concerning this project! Just open an issue or drop a message 🤓
+
+### The wiki is NOT final due to the ongoing unfinished project 😄
