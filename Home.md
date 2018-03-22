@@ -8,4 +8,4 @@ This wiki's purpose is to describe the project in more depth. For a general over
 
 I am looking forward to hearing of any ideas concerning this project! Just open an issue or drop a message 🤓
 
-### The wiki is NOT final due to the ongoing unfinished project 😄
+### This wiki is NOT final due to the ongoing unfinished project 😄
