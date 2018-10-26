@@ -1,3 +1,7 @@
+## This shopping list is not complete and includes some parts not needed! It is just more or less everything I ordered when starting that project 😄 
+
+## Will be updated and fitted to schematics I will upload soon!
+
 ### Raspberry and power supply
 1x Raspberry Pi Zero W 13,50€ (from pimoroni, incl. shipping to Germany)
 1x NT MUSB 2 WS
