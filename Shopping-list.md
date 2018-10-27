@@ -1,6 +1,4 @@
-## This shopping list is not complete and includes some parts not needed! It is just more or less everything I ordered when starting that project 😄 
-
-## Will be updated and fitted to schematics I will upload soon!
+## I think this shopping list now includes everything you need to solder that interface PCB. If you think there is missing something, feel free to open an issue in this repo 😃  
 
 ### Raspberry and power supply
 1x Raspberry Pi Zero W 13,50€ (from pimoroni, incl. shipping to Germany)
@@ -13,6 +11,30 @@ USB-power supply, 5 V, 2000 mA, Micro-USB
 
 exported from the final interface schematics:
 
+![shopping list](https://raw.githubusercontent.com/misteu/RPiCoffee/master/schematics_KiCadProject/InterfaceShoppingList.gif)
+
+### PCB printing @ Oshpark
+You can upload the project files from this repo directly to oshpark to get the same PCB I used. Pay attention to the missed routing as described in the wiki: https://github.com/misteu/RPiCoffee/wiki/Schematics
+
+Pricing was around 12USD for three PCBs including shipping to Germany.
+
+### To open the machine you need some special torx screwdriver:
+I bought a set of Torx bits from china-ebay, because I did not know which one would fit. You only need that one size called T20, everything inside the machine is tightened with philips screws.
+
+Here are pictures of that Torx bit you need:
+
+![Torx T20](https://github.com/misteu/RPiCoffee/blob/master/docs/images/torx.jpg) ![Torx T20](https://github.com/misteu/RPiCoffee/blob/master/docs/images/torxT20.jpg)
+
+Sicherheit Bit Set Manipulationssichere Schraubendreher Bohrer Hex Torx (Torx security screw bits, 12pcs) (ebay)
+2,99 €
+
+### To connect the front panel to your interface circuit you will need very thin insulated copper wire like that:
+
+Kupferlackdraht 0,1, 0,2 und 0,3 mm Durchmesser je 10m lang (enamelled copper wire, three different diameters, length: 10m each) (ebay)
+2,00 €
+
+
+The following list is just everthing I ordered and copied out of my shopping carts at ebay and reichelt. Stay with the list above. If something is missing, it should be listed below.
 
 > 15x
 > LTV 817
