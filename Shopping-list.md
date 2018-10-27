@@ -21,7 +21,7 @@ Pricing was around 12USD for three PCBs including shipping to Germany.
 ### To open the machine you need some special torx screwdriver:
 I bought a set of Torx bits from china-ebay, because I did not know which one would fit. You only need that one size called T20, everything inside the machine is tightened with philips screws.
 
-Here are pictures of that Torx bit you need:
+Here are pictures of the Torx bit you need:
 
 ![Torx T20](https://github.com/misteu/RPiCoffee/blob/master/docs/images/torx.jpg) ![Torx T20](https://github.com/misteu/RPiCoffee/blob/master/docs/images/torxT20.jpg)
 
