@@ -14,7 +14,7 @@ exported from the final interface schematics:
 ![shopping list](https://raw.githubusercontent.com/misteu/RPiCoffee/master/schematics_KiCadProject/InterfaceShoppingList.gif)
 
 ### PCB printing @ Oshpark
-You can upload the project files from this repo directly to oshpark to get the same PCB I used. Pay attention to the missed routing as described in the wiki: https://github.com/misteu/RPiCoffee/wiki/Schematics
+You can upload the project files from this repo directly to oshpark to get the same PCB I used. Pay attention for the the missing routing as described in the wiki: https://github.com/misteu/RPiCoffee/wiki/Schematics
 
 Pricing was around 12USD for three PCBs including shipping to Germany.
 
