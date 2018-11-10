@@ -13,6 +13,9 @@ exported from the final interface schematics:
 
 ![shopping list](https://raw.githubusercontent.com/misteu/RPiCoffee/master/schematics_KiCadProject/InterfaceShoppingList.gif)
 
+See my post for links at reichelt.de: https://github.com/misteu/RPiCoffee/issues/2#issuecomment-437574930
+
+
 ### PCB printing @ Oshpark
 You can upload the project files from this repo directly to oshpark to get the same PCB I used. Pay attention for the the missing routing as described in the wiki: https://github.com/misteu/RPiCoffee/wiki/Schematics
 
