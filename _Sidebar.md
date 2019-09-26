@@ -11,4 +11,5 @@
   * [[Progress|Progress]]
   * [[Shopping list|Shopping list]]
   * [[Schematics|Schematics]]
+  * [[Inputs and outputs on the PCB|Inputs and outputs on the PCB]]
 * [[Links|Links]]
